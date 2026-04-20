@@ -1,0 +1,10 @@
+# Required
+anthropic>=0.40.0
+elevenlabs>=1.9.0
+SpeechRecognition>=3.10.0
+PyAudio>=0.2.14
+pydub>=0.25.1
+
+# Optional STT backends - uncomment the one(s) you want to use:
+# openai-whisper>=20231117   # for --stt whisper-local
+# openai>=1.0.0              # for --stt whisper-api
